@@ -1,12 +1,12 @@
 ## Kontakt
 
-Vill du komma i kontakt med Desctopen (orförande för DESC)? Skicka ett mail till [desctop@datasektionen.se](mailto:desctop@datasektionen.se). Annars går det att chatta i [Discordservern](https://discord.gg/xwjCxXkmFM) eller skriva ett inlägg i [Facebookgruppen](https://www.facebook.com/groups/447431545372957/).
+Vill du komma i kontakt med DESCtop (orförande för DESC)? Skicka ett mail till [desctop@datasektionen.se](mailto:desctop@datasektionen.se). Annars går det också att chatta i [Discordservern](https://dsekt.se/desc).
 
-#### Desctop
+#### DESCtop
 
 Alvin Yang</br>
 [desctop@datasektionen.se](mailto:desctop@datasektionen.se)
 
-## Gå med i DESC
+## Gå med i DESC:s interngrupp
 
-DESC är en öppen nämnd. Om du är sektionsmedlem och vill vara med, så är du med. Mer eller mindre all kommunikation inom nämnden sker i [Discordservern](https://discord.gg/xJaATpd) och i [Facebookgruppen](https://www.facebook.com/groups/447431545372957/).
+All kommunikation inom nämnden sker i [Discordservern](https://dsekt.se/desc). Kontakta DESCtop om du vill vara med!

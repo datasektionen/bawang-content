@@ -1,35 +1,37 @@
 # DESC
 
-DESC (*Datas E-Sports Community*) is the CS chapter's gaming club. Our mission is to spread the joy of gaming to the CS chapter. We have an internal group that organizes LANs and game nights for the chapter.
+DESC (*Datas E-Sports Community*) is the CS chapter's gaming club. Our mission is to still the D-chapter's infinite thirst for gaming and gaming related events. We have an internal group that, among other things, organizes LANs and game nights for the chapter.
 
 ## What we do
 
-We organize a slew of activities related to e-sports and gaming in general. For example, we...
+We organize a slew of activities related to e-sports and gaming in general. **All are welcome!**
 
-* attend Dreamhack Winter yearly (sponsored by the chapter),
+We...
+
 * organize LANs that go on for entire weekends,
 * organize tournaments with prizes in META,
 * manage the chapters Nintendo Switch and VR gear,
 * watch e-sports events in META,
-* hold on- and offline gaming nights,
+* enjoy game nights every Friday,
 * speedrun Dark Souls,
-* get wrecked in Overwatch,
-* encourage members of the chapter to play more video games with eachother.
+* get aboslutely cooked in Overwatch,
+* encourage members of the chapter to play more video games with eachother,
+* Hang out in our Discord server,
+* and much more!
 
-Any other time we're hanging out in the Discord server.
+We always have a crap-ton of fun, in other words.
 
 ## Discord
 
 Join our Discord server!
 
-<a href="https://discord.gg/xwjCxXkmFM">
+<a href="https://dsekt.se/desc">
     <img 
          src="https://dsekt-assets.s3.amazonaws.com/namnder/desc/discord-logo.png" 
-         alt="DESCs Discordserver!"
+         alt="DESC:s Discord-server"
          width="100"
     >
 </a>
-
 ## Facebook
 
 Join our Facebook group!
