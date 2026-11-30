@@ -1,7 +1,9 @@
 ## Kontakt
 
 #### Anmälan
-Gå med genom att fylla i denna [länk](https://forms.gle/gaT6EWE5QfaRqNGK9)
+Gå med genom att fylla i denna [länk](https://dsekt.se/prylis)
+
+Gå också med i vår [MatterMost](https://mattermost.datasektionen.se/signup_user_complete/?id=9gokpq96jpggfnihpccqssyoso)
 
 #### Prylmånglaren
 

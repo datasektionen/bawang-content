@@ -1,7 +1,9 @@
 ## Contact
 
 #### Apply
-To join fill in this [form](https://forms.gle/gaT6EWE5QfaRqNGK9)
+To join fill in this [form](https://dsekt.se/prylis)
+
+Also join our [MatterMost](https://mattermost.datasektionen.se/signup_user_complete/?id=9gokpq96jpggfnihpccqssyoso)
 
 #### Prylmånglaren
 
