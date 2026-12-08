@@ -8,10 +8,10 @@ Marcus Sörberg<br>
 [lokalchef@datasektionen.se](mailto:lokalchef@datasektionen.se)
 {{- end }}
 
-#### Head of Chapter Hall (Me)
+#### Chapterhall Meister (Me)
 
-Vacant</br>
-[sektionslokal@medieteknik.com](mailto:sektionslokal@medieteknik.com)
+Bo Bendix Spångberg</br>
+[sla@metadorerna.se](mailto:sla@metadorerna.se)
 
 #### METAdorerna
 
