@@ -1,23 +1,22 @@
 ## Kontakt
 
-{{ if not .reception -}}
-
 #### Konglig Lokalchef (D)
 
 Marcus Sörberg<br>
 [lokalchef@datasektionen.se](mailto:lokalchef@datasektionen.se)
-{{- end }}
 
-#### Sektionslokalsansvarig (Me)
+#### Lokalmästare (Me)
 
-Vakant</br>
-[sektionslokal@medieteknik.com](mailto:sektionslokal@medieteknik.com)
+Bo Bendix Spångberg</br>
+[sla@metadorerna.se](mailto:sla@metadorerna.se)
 
 #### METAdorerna
 
 [metadorerna@datasektionen.se](mailto:metadorerna@datasektionen.se)
 
 ## Länkar
+
+- [METAdorernas hemsida](https://metadorerna.se/)
 
 - [METAs Discord](https://dsekt.se/metacord)
 
